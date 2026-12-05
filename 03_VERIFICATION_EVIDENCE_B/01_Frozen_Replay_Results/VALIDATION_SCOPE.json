@@ -1,0 +1,27 @@
+{
+  "title": "JEI H51-P3 frozen-response attribution replay: provenance and validation evidence",
+  "source_step08_report_sha256": "26e0b32dcba96ba2a6171bd40e0fe523106eb562f103b3125fbde6366881b559",
+  "replay_script_sha256": "27d4b50bcedae45c3e83a42a506060f0c0bd97c6e4333ea4af33f21e9df26598",
+  "source_step07_candidate_sha256": "c3ae047eb9c8287c291af9a47a6a61f3c69b31c0e6af79575d003de731b751fd",
+  "status": "STEP08_ISOLATED_FROZEN_REPLAY_PASS_NOT_FULL_END_TO_END",
+  "image_derived_response_matrices_in_this_package": false,
+  "frozen_models_in_this_package": false,
+  "image_files_or_checkpoint_files_in_this_package": false,
+  "full_image_to_prediction_reproduction_claimed": false,
+  "summary_metric_checks_passed": 324,
+  "summary_metric_checks_total": 324,
+  "detector_auc_checks_passed": 30,
+  "detector_auc_checks_total": 30,
+  "row_level_mismatch_count": 0,
+  "bank_method_prediction_rows_recomputed": 621000,
+  "missing_intermediate_manifest_artifacts": 50,
+  "missing_artifact_type_counts": {
+    ".npz": 38,
+    ".json": 6,
+    ".csv": 6
+  },
+  "test_groups": 1500,
+  "bows2_groups": 10000,
+  "qualification": "Audit values reproduced here were taken from the supplied Step08 report. A code-only repository cannot recompute the research results without the private input archives.",
+  "rights_and_reviewer_data_access": "UNVERIFIED / BLOCKED"
+}

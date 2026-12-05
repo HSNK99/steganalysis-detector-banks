@@ -1,0 +1,73 @@
+{
+  "status": "STAGE12_INDEPENDENT_BOOTSTRAP_HOLM_MATCHED",
+  "scope": "Frozen BOSSBase 0.4-bpp predictions, four archived post-lock contrasts; not retraining or inference",
+  "predictions_sha256": "a43b66524f52a8d9cb1ad0db22842debf4c6c31249a9ac6b508aa567ae7b941c",
+  "lock_sha256": "656bf351154e0f1d7fb29d78b29879d2e12116ae43846474c5d9e89e4e59eab0",
+  "expected_csv_sha256": "802aee73d209f2724fb2005295540a5b3b7e570f8980400fa76e676c25c59daa",
+  "checks": {
+    "prediction_file_total_rows": 81000,
+    "used_stego_prediction_rows": 45000,
+    "identity_clusters": 1500,
+    "derivatives_per_identity": 5,
+    "bank_method_combinations": 6
+  },
+  "bootstrap_resamples": 2000,
+  "seed": 42,
+  "p_value_status": "post-lock analytical completion",
+  "contrasts": [
+    {
+      "contrast": "C1: w4-reference @logistic",
+      "estimate_pp": 7.333333333333333,
+      "ci_lo_pp": 6.386666666666667,
+      "ci_hi_pp": 8.28,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 42,
+      "extreme_centered_replicates": 0,
+      "p_boot_plus1": 0.0004997501249375312,
+      "p_holm": 0.001999000499750125,
+      "reject_0.05": true
+    },
+    {
+      "contrast": "C2: enhanced-w4 @logistic",
+      "estimate_pp": 1.6666666666666667,
+      "ci_lo_pp": 0.9199999999999998,
+      "ci_hi_pp": 2.466666666666667,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 42,
+      "extreme_centered_replicates": 0,
+      "p_boot_plus1": 0.0004997501249375312,
+      "p_holm": 0.001999000499750125,
+      "reject_0.05": true
+    },
+    {
+      "contrast": "C3: logistic-rule @w4",
+      "estimate_pp": 8.333333333333332,
+      "ci_lo_pp": 7.3596666666666675,
+      "ci_hi_pp": 9.293333333333335,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 42,
+      "extreme_centered_replicates": 0,
+      "p_boot_plus1": 0.0004997501249375312,
+      "p_holm": 0.001999000499750125,
+      "reject_0.05": true
+    },
+    {
+      "contrast": "C4: interaction reference->w4",
+      "estimate_pp": 3.0533333333333337,
+      "ci_lo_pp": 1.826666666666667,
+      "ci_hi_pp": 4.280333333333332,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 42,
+      "extreme_centered_replicates": 0,
+      "p_boot_plus1": 0.0004997501249375312,
+      "p_holm": 0.001999000499750125,
+      "reject_0.05": true
+    }
+  ],
+  "differences": [],
+  "no_training": true,
+  "no_fitting": true,
+  "no_calibration": true,
+  "no_network_inference": true,
+  "original_files_modified": false
+}

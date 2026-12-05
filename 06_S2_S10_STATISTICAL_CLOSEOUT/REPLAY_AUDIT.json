@@ -1,0 +1,26 @@
+{
+  "status": "COMPLETE_WITH_DOCUMENTED_DISPLAY_DISCREPANCIES",
+  "replayed": {
+    "S2_test": {
+      "cells": 72,
+      "display_matches": 72
+    },
+    "S10_test": {
+      "cells": 108,
+      "display_matches": 105
+    },
+    "S2_bows2": {
+      "cells": 72,
+      "display_matches": 72
+    },
+    "S10_bows2": {
+      "cells": 108,
+      "display_matches": 107
+    }
+  },
+  "input_shas": {
+    "test_predictions": "a43b66524f52a8d9cb1ad0db22842debf4c6c31249a9ac6b508aa567ae7b941c",
+    "bows2_predictions": "5d98ce81137dd239a408e993cde069e0c67c44324e174c8805eb322ccfcb8ccd"
+  },
+  "not_rerun": []
+}

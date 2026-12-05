@@ -1,0 +1,13 @@
+dataset,bank,layer,top1_tie_aware_pct,top3_pct,mean_rank,retention_pct,mean_set_size,singleton_pct,singleton_accuracy_pct
+BOSSBase test,Baseline,Logistic,48.59,85.28,1.997,95.11,3.384,6.13,89.35
+BOSSBase test,Baseline,Rule,42.81,83.41,2.131,95.93,3.897,4.36,74.01
+BOSSBase test,Detail-preserving,Logistic,55.92,88.37,1.821,93.89,3.019,10.77,84.78
+BOSSBase test,Detail-preserving,Rule,47.36,85.71,2.002,95.03,3.958,7.32,74.86
+BOSSBase test,Hybrid-filter,Logistic,57.59,89.25,1.781,93.43,2.868,12.89,87.38
+BOSSBase test,Hybrid-filter,Rule,48.93,86.61,1.961,95.41,3.827,8.45,77.92
+BOWS2 transfer,Baseline,Logistic,39.83,79.72,2.245,92.87,3.612,3.98,82.86
+BOWS2 transfer,Baseline,Rule,34.94,77.45,2.371,96.83,4.278,2.85,64.54
+BOWS2 transfer,Detail-preserving,Logistic,44.40,82.46,2.125,89.35,3.204,8.14,72.33
+BOWS2 transfer,Detail-preserving,Rule,37.87,80.08,2.271,96.13,4.269,5.07,71.32
+BOWS2 transfer,Hybrid-filter,Logistic,45.60,82.97,2.095,88.03,3.054,9.65,71.93
+BOWS2 transfer,Hybrid-filter,Rule,39.04,80.39,2.250,95.24,4.126,6.40,69.23

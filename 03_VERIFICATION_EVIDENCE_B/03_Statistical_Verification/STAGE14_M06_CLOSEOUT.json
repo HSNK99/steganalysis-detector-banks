@@ -1,0 +1,20 @@
+{
+  "audit": "Stage14_M06_frozen_bootstrap_holm",
+  "M06": "CLOSED_WITH_SCOPE_AND_SOURCE_LIMITATION",
+  "matched_contrasts": 4,
+  "matched_individual_fields": 36,
+  "independent_local_pred_file_read_by_assistant": false,
+  "report_sha256": "025dd7985964fb4757934c64d1aea2e7234ee05578a00686093262d49239e9e0",
+  "script_sha256": "d7c8905da2361d03e9cc04040e0675fe8144d32acd1615904fb820f5fdf0e6ef",
+  "archived_statistical_csv_sha256": "cca55d131f5294fb75092bbba2b8da9dd45fd615de899da308afa62bbb220eb7",
+  "one_click_embedded_expected_csv_sha256": "802aee73d209f2724fb2005295540a5b3b7e570f8980400fa76e676c25c59daa",
+  "predictions_sha256_user_local_verified": "a43b66524f52a8d9cb1ad0db22842debf4c6c31249a9ac6b508aa567ae7b941c",
+  "lock_sha256_user_local_verified": "656bf351154e0f1d7fb29d78b29879d2e12116ae43846474c5d9e89e4e59eab0",
+  "remaining_gates": [
+    "M01-M03 training_run_provenance_partial",
+    "M04 portable_patch_integration",
+    "M07 design_history_caveat",
+    "M08 sharing_rights_clean_replay_and_repository"
+  ],
+  "publication_permission": "BLOCKED"
+}

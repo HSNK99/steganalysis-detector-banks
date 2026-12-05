@@ -1,0 +1,60 @@
+{
+  "status": "STEP08_ISOLATED_FROZEN_REPLAY_PASS_NOT_FULL_END_TO_END",
+  "scope": "portable isolated-from-original-project rescore from Step07 private candidate",
+  "candidate_zip_sha256": "c3ae047eb9c8287c291af9a47a6a61f3c69b31c0e6af79575d003de731b751fd",
+  "verified_candidate_files": 100,
+  "source_lock_hash_verified_from_step07_ledger": true,
+  "frozen_decision_models": 3,
+  "fit_cal_disjoint": true,
+  "recorded_historical_evaluation_code_hashes_verified_in_ledger": true,
+  "dataset_counts": {
+    "test": {
+      "identities": 1500,
+      "response_rows_per_bank": 9000
+    },
+    "bows2": {
+      "identities": 10000,
+      "response_rows_per_bank": 60000
+    }
+  },
+  "prediction_rows_recomputed_bank_method": 621000,
+  "matched_aggregate_metrics": 324,
+  "total_aggregate_metrics": 324,
+  "matched_aucs": 30,
+  "total_aucs": 30,
+  "row_level_mismatches": [],
+  "auc_mismatches": [],
+  "manifest_artifacts_present_and_verified": 12,
+  "manifest_artifact_references_not_in_candidate": 50,
+  "missing_manifest_artifact_types": {
+    ".npz": 38,
+    ".json": 6,
+    ".csv": 6
+  },
+  "safety": {
+    "training": false,
+    "fitting": false,
+    "calibration": false,
+    "network_inference": false,
+    "checkpoint_loading": false,
+    "original_project_needed": false,
+    "identity_rows_written_to_report": 0
+  },
+  "publication_permission": "BLOCKED_PENDING_DERIVED_DATA_RIGHTS_AND_MANUAL_CODE_REVIEW",
+  "limitations": [
+    "Reproduces only the archived 0.4-bpp inference-to-attribution decision layer from stored responses.",
+    "Not network image inference, checkpoint execution, detector training or full end-to-end reproduction.",
+    "Source Step07 deliberately excludes 11 historical Python files and one unstructured environment text.",
+    "Sanitised metadata must not replace historical proof objects in source provenance claims.",
+    "Not all source manifest's intermediate .npz members are included in release candidate.",
+    "Bootstrap intervals and Holm multiple-comparison calculations were not independently reproduced here.",
+    "No review of BOSSBase/BOWS2 data licence, response/ID dissemination rights, or re-identification risk.",
+    "Passing audit is not permission to upload private candidate anywhere."
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "time_utc": "2026-12-05T05:56:06.784852+00:00"
+}

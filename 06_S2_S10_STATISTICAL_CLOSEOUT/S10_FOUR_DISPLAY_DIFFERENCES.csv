@@ -1,0 +1,5 @@
+dataset,contrast,metric,statistic,published_text_3dp,reproduced_unrounded,round_to_nearest_3dp,difference_published_minus_replay,classification
+test,enhanced-reference @rule_calibrated,mean_set,ci_high,-0.038,-0.037463330756873,-0.037,-0.0005366692,DISPLAY_PRECISION_DISCREPANCY
+test,logistic-rule @reference,mean_set,estimate,-0.514,-0.513466656208038,-0.513,-0.0005333438,DISPLAY_PRECISION_DISCREPANCY
+test,logistic-rule @w4,mean_set,estimate,-0.940,-0.939466655254364,-0.939,-0.0005333447,DISPLAY_PRECISION_DISCREPANCY
+bows2,w4-reference @logistic_raw,mean_set,ci_low,-0.422,-0.421499940752983,-0.421,-0.0005000592,FLOAT32_HALF_BOUNDARY_REVIEW

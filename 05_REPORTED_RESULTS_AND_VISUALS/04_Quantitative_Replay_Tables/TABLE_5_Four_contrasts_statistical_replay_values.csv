@@ -1,0 +1,5 @@
+contrast,estimate_pp,ci_low_pp,ci_high_pp,holm_p,method,resamples,scope
+C1: w4-reference @logistic,7.33,6.39,8.28,0.002,identity-cluster bootstrap,2000,"archived post-lock, user-local verification"
+C2: enhanced-w4 @logistic,1.67,0.92,2.47,0.002,identity-cluster bootstrap,2000,"archived post-lock, user-local verification"
+C3: logistic-rule @w4,8.33,7.36,9.29,0.002,identity-cluster bootstrap,2000,"archived post-lock, user-local verification"
+C4: interaction reference->w4,3.05,1.83,4.28,0.002,identity-cluster bootstrap,2000,"archived post-lock, user-local verification"
